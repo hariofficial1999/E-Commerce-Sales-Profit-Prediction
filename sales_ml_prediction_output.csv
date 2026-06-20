@@ -1,0 +1,301 @@
+Amount,Quantity,Category,Sub-Category,PaymentMode,State,City,Actual Profit,Predicted Profit,Actual Profit Status,Predicted Profit Status
+222,5,Clothing,Hankerchief,COD,Delhi,Delhi,74,44.7,Loss,Loss
+450,4,Furniture,Bookcases,COD,Madhya Pradesh,Bhopal,-190,40.4,Profit,Profit
+54,3,Clothing,T-shirt,UPI,Maharashtra,Pune,14,5.59,Profit,Profit
+319,6,Electronics,Accessories,Credit Card,Bihar,Patna,102,38.48,Profit,Profit
+212,2,Furniture,Chairs,COD,Madhya Pradesh,Indore,-24,3.1,No Profit No Loss,Loss
+44,3,Clothing,Stole,UPI,Madhya Pradesh,Indore,-8,0.95,Profit,Profit
+282,4,Clothing,Trousers,Debit Card,Punjab,Amritsar,14,56.24,Profit,Profit
+119,7,Clothing,Saree,EMI,Himachal Pradesh,Simla,56,-2.1,Profit,Profit
+689,5,Clothing,Saree,COD,Maharashtra,Mumbai,90,32.72,Profit,Profit
+32,3,Clothing,Shirt,UPI,Rajasthan,Jaipur,6,-2.16,Loss,Profit
+31,4,Clothing,Stole,COD,Goa,Goa,-11,-11.62,Profit,Profit
+1263,5,Clothing,Trousers,EMI,Rajasthan,Jaipur,-56,217.23,Profit,Loss
+110,5,Clothing,Stole,Debit Card,Maharashtra,Pune,20,17.38,Profit,Profit
+22,4,Clothing,Hankerchief,Credit Card,Andhra Pradesh,Hyderabad,-8,-8.54,Loss,Profit
+1301,5,Electronics,Accessories,Credit Card,Karnataka,Bangalore,573,207.28,Loss,Loss
+353,8,Clothing,Saree,COD,Gujarat,Ahmedabad,90,-65.77,Profit,Profit
+4,1,Clothing,Skirt,Credit Card,Jammu and Kashmir,Kashmir,-3,-0.12,Profit,Profit
+132,3,Clothing,Saree,COD,Punjab,Chandigarh,-10,-6.77,Profit,Profit
+59,6,Clothing,Kurti,Debit Card,Goa,Goa,24,-13.88,Profit,Loss
+74,8,Clothing,Skirt,UPI,Madhya Pradesh,Indore,-123,-13.61,Profit,Loss
+508,2,Electronics,Accessories,Debit Card,Madhya Pradesh,Indore,203,108.46,Loss,Profit
+41,6,Clothing,Hankerchief,COD,Himachal Pradesh,Simla,11,4.63,Loss,Profit
+45,4,Clothing,Skirt,EMI,Maharashtra,Pune,8,-2.41,Profit,Profit
+511,3,Furniture,Chairs,UPI,Madhya Pradesh,Indore,194,68.11,Profit,Profit
+14,2,Clothing,Leggings,COD,Maharashtra,Mumbai,-3,-1.5,Profit,Profit
+210,2,Electronics,Phones,COD,Punjab,Amritsar,62,-13.79,Loss,Profit
+321,5,Clothing,Saree,UPI,Kerala,Thiruvananthapuram,315,-38.09,Loss,Profit
+8,1,Clothing,Stole,COD,Himachal Pradesh,Simla,-2,2.28,No Profit No Loss,Loss
+534,2,Electronics,Electronic Games,Debit Card,Maharashtra,Mumbai,5,-145.11,Loss,Profit
+28,4,Clothing,Skirt,COD,Uttar Pradesh,Prayagraj,6,0.81,Profit,Profit
+287,12,Furniture,Chairs,UPI,Madhya Pradesh,Indore,-280,-27.56,Loss,Profit
+95,2,Clothing,Stole,UPI,Uttar Pradesh,Lucknow,5,16.72,Profit,Profit
+27,2,Clothing,Skirt,COD,Maharashtra,Mumbai,5,1.86,Profit,Loss
+140,2,Electronics,Phones,COD,Maharashtra,Mumbai,28,-17.08,Loss,Profit
+656,2,Furniture,Bookcases,Credit Card,Goa,Goa,-36,68.86,Profit,Profit
+44,3,Clothing,Hankerchief,Debit Card,Madhya Pradesh,Indore,-26,10.79,Profit,Profit
+216,4,Clothing,Stole,COD,West Bengal,Kolkata,50,44.33,Loss,Loss
+213,14,Clothing,Shirt,COD,Uttar Pradesh,Mathura,4,-8.42,Profit,Profit
+341,7,Clothing,Stole,Debit Card,Maharashtra,Mumbai,160,14.61,Profit,Profit
+17,4,Clothing,Skirt,Debit Card,Madhya Pradesh,Indore,-13,-1.49,Profit,Loss
+925,5,Electronics,Electronic Games,COD,Maharashtra,Mumbai,-447,12.72,Profit,Profit
+50,5,Furniture,Furnishings,COD,Rajasthan,Udaipur,-28,-59.67,Loss,Loss
+720,2,Electronics,Printers,UPI,Gujarat,Surat,43,-28.42,Profit,Profit
+62,6,Clothing,Skirt,COD,Delhi,Delhi,6,-12.7,Loss,Loss
+306,3,Clothing,Saree,Debit Card,Maharashtra,Mumbai,-147,-4.88,Profit,Loss
+246,5,Clothing,Hankerchief,COD,Maharashtra,Mumbai,98,55.53,Profit,Profit
+46,5,Clothing,Skirt,Debit Card,Madhya Pradesh,Indore,14,4.35,Profit,Profit
+94,7,Clothing,Leggings,UPI,Punjab,Chandigarh,7,-21.01,Loss,Loss
+117,2,Clothing,Trousers,Debit Card,Goa,Goa,36,-18.36,Profit,Profit
+82,5,Clothing,T-shirt,EMI,Madhya Pradesh,Bhopal,-39,-1.76,Loss,Loss
+125,3,Electronics,Accessories,COD,West Bengal,Kolkata,0,6.48,Loss,Loss
+122,3,Furniture,Furnishings,UPI,Maharashtra,Mumbai,-21,1.21,Profit,Profit
+55,4,Clothing,Saree,UPI,Punjab,Chandigarh,-26,7.64,Profit,Loss
+652,6,Furniture,Furnishings,Debit Card,Madhya Pradesh,Bhopal,13,34.71,Profit,Loss
+19,3,Clothing,Skirt,UPI,Bihar,Patna,0,-6.05,Profit,Profit
+103,2,Clothing,Hankerchief,COD,Maharashtra,Mumbai,36,18.0,Profit,Loss
+1549,4,Electronics,Phones,Credit Card,Madhya Pradesh,Bhopal,-439,147.06,Profit,Profit
+171,2,Electronics,Electronic Games,COD,Rajasthan,Udaipur,2,51.45,Profit,Profit
+42,1,Electronics,Accessories,UPI,Delhi,Delhi,15,-0.37,Profit,Profit
+189,4,Furniture,Furnishings,Debit Card,Gujarat,Ahmedabad,60,-4.85,Profit,Profit
+117,3,Electronics,Phones,COD,Karnataka,Bangalore,-6,-9.93,Loss,Loss
+44,5,Clothing,Saree,UPI,Gujarat,Ahmedabad,-17,-3.8,Loss,Profit
+175,3,Clothing,Saree,COD,Kerala,Thiruvananthapuram,77,-15.07,Loss,Profit
+17,5,Clothing,Skirt,Debit Card,Maharashtra,Pune,-12,-2.19,Profit,Profit
+58,4,Clothing,Saree,UPI,Tamil Nadu,Chennai,0,-13.56,Loss,Profit
+29,4,Clothing,Hankerchief,UPI,Andhra Pradesh,Hyderabad,10,-2.32,Loss,Profit
+296,11,Clothing,Saree,COD,Gujarat,Ahmedabad,225,24.75,Profit,Profit
+43,2,Clothing,Saree,COD,Maharashtra,Mumbai,-5,-2.45,Loss,Loss
+30,2,Clothing,Stole,COD,Maharashtra,Mumbai,-10,-12.93,Loss,Loss
+485,4,Electronics,Electronic Games,COD,Uttar Pradesh,Lucknow,29,-20.28,Profit,Profit
+37,3,Clothing,Hankerchief,Debit Card,Madhya Pradesh,Indore,17,13.06,Profit,Profit
+63,2,Clothing,Shirt,COD,Madhya Pradesh,Indore,14,17.9,Profit,Profit
+47,7,Clothing,Hankerchief,UPI,Bihar,Patna,20,3.78,Loss,Loss
+333,3,Electronics,Phones,COD,Madhya Pradesh,Bhopal,-15,30.0,Loss,Profit
+110,4,Clothing,Saree,EMI,Madhya Pradesh,Indore,-68,-11.22,Loss,Loss
+688,6,Electronics,Accessories,Debit Card,Uttar Pradesh,Mathura,-103,100.03,Profit,Loss
+31,5,Clothing,Skirt,UPI,Maharashtra,Mumbai,-7,-0.27,Profit,Profit
+71,3,Clothing,T-shirt,COD,Delhi,Delhi,19,9.66,Profit,Profit
+196,5,Electronics,Phones,COD,Delhi,Delhi,-7,-60.12,Profit,Loss
+128,3,Clothing,Saree,COD,Uttar Pradesh,Lucknow,4,0.32,Profit,Loss
+80,3,Clothing,Stole,EMI,Nagaland,Kohima,22,-3.63,Loss,Loss
+9,3,Clothing,Skirt,UPI,Bihar,Patna,-1,-7.44,Loss,Loss
+412,6,Clothing,Saree,COD,Maharashtra,Mumbai,412,-48.98,Profit,Profit
+76,3,Clothing,Hankerchief,COD,Maharashtra,Pune,19,-3.19,Loss,Profit
+125,5,Clothing,Shirt,EMI,Delhi,Delhi,15,31.41,Loss,Loss
+17,3,Clothing,Hankerchief,Debit Card,West Bengal,Kolkata,7,3.33,Profit,Profit
+134,2,Furniture,Chairs,COD,Kerala,Thiruvananthapuram,-34,-52.78,Loss,Loss
+93,2,Clothing,Stole,Credit Card,Gujarat,Ahmedabad,44,14.36,Loss,Profit
+53,3,Furniture,Furnishings,UPI,Maharashtra,Mumbai,8,-8.86,Loss,Profit
+92,6,Clothing,Hankerchief,Credit Card,Maharashtra,Pune,5,7.96,Profit,Profit
+300,2,Electronics,Printers,COD,Nagaland,Kohima,42,63.04,Profit,Profit
+406,2,Clothing,Saree,COD,Maharashtra,Pune,126,70.71,Loss,Loss
+485,4,Clothing,Saree,EMI,Goa,Goa,199,16.77,Profit,Profit
+19,3,Clothing,Hankerchief,Credit Card,Jammu and Kashmir,Kashmir,-15,1.4,Profit,Profit
+45,3,Clothing,Stole,COD,Madhya Pradesh,Indore,16,2.48,Profit,Profit
+176,5,Furniture,Furnishings,COD,Bihar,Patna,-13,-37.94,Loss,Profit
+136,5,Clothing,Saree,COD,Madhya Pradesh,Indore,-33,1.91,Profit,Profit
+63,6,Clothing,Leggings,COD,Bihar,Patna,-17,-8.32,Loss,Profit
+62,5,Clothing,Kurti,COD,Uttar Pradesh,Lucknow,-56,-19.58,Loss,Loss
+227,5,Clothing,Stole,COD,Uttar Pradesh,Mathura,48,48.96,Loss,Loss
+201,4,Furniture,Furnishings,UPI,Delhi,Delhi,32,-13.1,Profit,Loss
+95,4,Furniture,Furnishings,COD,Gujarat,Ahmedabad,11,-27.29,Loss,Profit
+349,2,Clothing,Saree,Debit Card,Maharashtra,Pune,-24,-7.95,Profit,Profit
+319,5,Clothing,Saree,Debit Card,Bihar,Patna,312,-38.61,Loss,Profit
+165,3,Clothing,Stole,COD,Madhya Pradesh,Indore,30,42.05,Loss,Profit
+1361,3,Furniture,Tables,COD,Maharashtra,Pune,980,289.83,Loss,Loss
+1364,5,Furniture,Tables,Credit Card,Tamil Nadu,Chennai,1864,235.34,Profit,Loss
+424,9,Furniture,Chairs,Debit Card,Maharashtra,Mumbai,-17,35.07,Profit,Profit
+82,4,Clothing,Kurti,COD,Kerala,Thiruvananthapuram,-33,-33.33,Loss,Profit
+61,2,Electronics,Accessories,COD,Sikkim,Gangtok,18,-9.63,Profit,Profit
+176,6,Electronics,Accessories,COD,Himachal Pradesh,Simla,37,-8.71,Profit,Loss
+27,1,Clothing,Stole,UPI,Nagaland,Kohima,5,-3.82,Loss,Loss
+146,1,Electronics,Phones,UPI,Gujarat,Ahmedabad,66,-13.81,Profit,Loss
+97,4,Clothing,Saree,COD,Madhya Pradesh,Indore,-45,-20.83,Loss,Profit
+734,2,Furniture,Chairs,COD,Madhya Pradesh,Indore,248,102.8,Loss,Profit
+59,3,Clothing,Leggings,Debit Card,Jammu and Kashmir,Kashmir,-30,1.9,Loss,Loss
+149,3,Clothing,Saree,Debit Card,Gujarat,Ahmedabad,15,-13.84,Profit,Profit
+22,2,Clothing,Leggings,Debit Card,Uttar Pradesh,Prayagraj,9,4.38,Loss,Loss
+1061,8,Furniture,Bookcases,EMI,Jammu and Kashmir,Kashmir,-36,215.75,Loss,Profit
+49,2,Clothing,Stole,COD,Madhya Pradesh,Bhopal,-31,0.5,No Profit No Loss,Profit
+54,4,Clothing,Shirt,COD,Karnataka,Bangalore,12,5.29,Loss,Profit
+935,4,Electronics,Electronic Games,UPI,Madhya Pradesh,Indore,114,115.41,Profit,Profit
+17,2,Clothing,Skirt,Credit Card,Jammu and Kashmir,Kashmir,1,2.35,Profit,Profit
+314,3,Electronics,Electronic Games,Credit Card,Maharashtra,Mumbai,-41,-41.73,Profit,Profit
+671,5,Electronics,Electronic Games,COD,Karnataka,Bangalore,-309,-25.0,Profit,Loss
+40,3,Clothing,Saree,Credit Card,Uttar Pradesh,Mathura,0,-21.36,Profit,Profit
+27,2,Clothing,Stole,COD,Haryana,Chandigarh,-25,-3.76,Profit,Profit
+85,4,Clothing,Saree,COD,Kerala,Thiruvananthapuram,-9,-22.48,Loss,Profit
+149,3,Clothing,Stole,UPI,Maharashtra,Mumbai,136,31.77,Profit,Profit
+261,6,Clothing,Shirt,Credit Card,Madhya Pradesh,Indore,13,54.72,Profit,Profit
+1700,3,Clothing,Trousers,COD,Maharashtra,Mumbai,85,324.17,Loss,Profit
+965,3,Electronics,Printers,COD,Madhya Pradesh,Indore,-68,230.53,Profit,Profit
+224,3,Furniture,Chairs,COD,Jammu and Kashmir,Kashmir,-81,-26.57,No Profit No Loss,Profit
+2457,11,Electronics,Electronic Games,EMI,Maharashtra,Mumbai,665,334.97,Loss,Profit
+52,2,Clothing,Stole,COD,Bihar,Patna,14,13.04,Loss,Loss
+6,1,Clothing,Hankerchief,UPI,Madhya Pradesh,Indore,-3,0.65,Profit,Profit
+65,2,Clothing,T-shirt,UPI,Rajasthan,Jaipur,17,8.86,Profit,Profit
+250,3,Clothing,Trousers,COD,West Bengal,Kolkata,100,19.54,Profit,Profit
+154,3,Clothing,Hankerchief,COD,Maharashtra,Pune,39,38.04,Loss,Loss
+207,2,Clothing,Saree,UPI,Maharashtra,Mumbai,-100,-25.29,Profit,Profit
+128,1,Clothing,Saree,COD,West Bengal,Kolkata,55,-28.05,Profit,Profit
+366,3,Furniture,Bookcases,COD,Gujarat,Ahmedabad,84,76.31,Loss,Loss
+12,2,Clothing,Skirt,Credit Card,Maharashtra,Pune,2,-2.62,Profit,Profit
+53,4,Clothing,Hankerchief,COD,Madhya Pradesh,Bhopal,2,1.66,Loss,Profit
+140,4,Furniture,Furnishings,COD,Jammu and Kashmir,Kashmir,-58,-9.96,Loss,Profit
+31,2,Clothing,Saree,Credit Card,Maharashtra,Mumbai,-2,-14.82,Loss,Loss
+107,3,Clothing,Shirt,COD,Rajasthan,Udaipur,37,22.35,Profit,Profit
+1599,6,Electronics,Electronic Games,UPI,Rajasthan,Udaipur,37,-32.87,Profit,Profit
+269,1,Electronics,Electronic Games,COD,Madhya Pradesh,Indore,91,-14.61,Profit,Loss
+139,3,Clothing,Shirt,UPI,Rajasthan,Udaipur,30,47.27,Loss,Loss
+770,3,Electronics,Accessories,COD,Delhi,Delhi,323,37.02,Profit,Profit
+141,7,Furniture,Furnishings,UPI,Madhya Pradesh,Indore,28,-29.25,Loss,Profit
+54,2,Clothing,Stole,COD,Madhya Pradesh,Indore,27,10.61,Profit,Profit
+14,2,Clothing,Hankerchief,UPI,Karnataka,Bangalore,7,2.6,Profit,Profit
+161,3,Clothing,Stole,COD,Madhya Pradesh,Indore,40,43.27,Profit,Profit
+13,2,Clothing,Hankerchief,COD,Delhi,Delhi,0,0.95,Profit,Loss
+50,1,Clothing,Stole,EMI,Andhra Pradesh,Hyderabad,16,-1.63,Loss,Loss
+27,2,Clothing,T-shirt,UPI,Rajasthan,Jaipur,9,3.05,Loss,Profit
+376,7,Clothing,Stole,Credit Card,Nagaland,Kohima,0,32.8,No Profit No Loss,Profit
+13,2,Clothing,Hankerchief,UPI,Madhya Pradesh,Indore,5,1.3,Profit,Profit
+311,1,Electronics,Electronic Games,EMI,Himachal Pradesh,Simla,40,45.17,Profit,Profit
+257,2,Clothing,Saree,COD,Maharashtra,Mumbai,3,-35.37,Loss,Profit
+48,2,Clothing,Shirt,COD,Gujarat,Ahmedabad,11,7.98,Profit,Profit
+1069,6,Clothing,Saree,EMI,Punjab,Chandigarh,0,190.62,Profit,Profit
+765,3,Electronics,Electronic Games,COD,Madhya Pradesh,Indore,-36,73.16,Profit,Profit
+749,7,Furniture,Furnishings,COD,Rajasthan,Udaipur,-307,-3.42,Profit,Profit
+2452,7,Furniture,Bookcases,UPI,Gujarat,Surat,191,520.95,Loss,Profit
+46,3,Clothing,Hankerchief,COD,Himachal Pradesh,Simla,13,9.37,Profit,Profit
+55,2,Clothing,Kurti,COD,West Bengal,Kolkata,18,-6.27,Profit,Profit
+27,3,Clothing,Skirt,COD,Jammu and Kashmir,Kashmir,6,-1.18,Profit,Profit
+143,5,Clothing,Saree,UPI,Gujarat,Ahmedabad,-124,-23.24,Profit,Profit
+43,3,Clothing,Shirt,COD,Maharashtra,Mumbai,21,3.0,Profit,Loss
+228,3,Electronics,Electronic Games,Credit Card,Madhya Pradesh,Bhopal,63,-12.97,Profit,Profit
+100,4,Clothing,Stole,COD,Maharashtra,Mumbai,6,-10.11,Profit,Profit
+719,6,Furniture,Chairs,COD,Maharashtra,Mumbai,303,38.39,Profit,Profit
+30,1,Clothing,T-shirt,UPI,Punjab,Chandigarh,13,2.27,Profit,Profit
+62,1,Electronics,Phones,UPI,Goa,Goa,-1,-17.64,Profit,Profit
+78,2,Furniture,Furnishings,UPI,Madhya Pradesh,Indore,-6,-2.31,Profit,Profit
+88,7,Clothing,Hankerchief,UPI,Delhi,Delhi,11,-30.04,Profit,Profit
+26,4,Clothing,Hankerchief,COD,Gujarat,Ahmedabad,7,0.25,Profit,Profit
+359,5,Furniture,Bookcases,COD,Tamil Nadu,Chennai,-338,112.05,Profit,Profit
+143,1,Furniture,Bookcases,COD,West Bengal,Kolkata,32,-21.68,Profit,Loss
+263,5,Clothing,Stole,COD,Maharashtra,Mumbai,50,41.18,Loss,Loss
+1824,8,Electronics,Phones,Credit Card,Punjab,Chandigarh,1303,239.5,Profit,Profit
+29,3,Clothing,Saree,UPI,Madhya Pradesh,Indore,9,-7.54,Profit,Profit
+148,3,Clothing,Saree,Debit Card,Maharashtra,Pune,25,24.96,Loss,Loss
+262,2,Electronics,Printers,Debit Card,Bihar,Patna,215,33.82,Profit,Profit
+238,2,Clothing,Saree,COD,Maharashtra,Mumbai,20,3.14,Profit,Profit
+294,2,Electronics,Printers,Debit Card,Madhya Pradesh,Indore,138,78.05,Loss,Loss
+22,4,Clothing,Kurti,COD,Madhya Pradesh,Indore,-15,-5.74,Profit,Profit
+88,2,Clothing,Shirt,Debit Card,Maharashtra,Mumbai,19,15.79,Profit,Profit
+60,4,Clothing,Stole,COD,West Bengal,Kolkata,21,-1.93,Profit,Profit
+27,1,Clothing,Stole,UPI,Andhra Pradesh,Hyderabad,-15,-3.6,Loss,Profit
+24,3,Clothing,Hankerchief,COD,Maharashtra,Mumbai,11,4.41,Loss,Profit
+189,1,Clothing,Saree,UPI,Delhi,Delhi,4,10.09,Loss,Profit
+557,2,Electronics,Electronic Games,COD,West Bengal,Kolkata,-111,-17.31,Profit,Profit
+193,3,Clothing,Saree,EMI,Madhya Pradesh,Bhopal,-166,-3.95,Profit,Profit
+312,7,Furniture,Chairs,COD,Madhya Pradesh,Indore,-312,19.11,Profit,Profit
+87,9,Clothing,Skirt,COD,Madhya Pradesh,Indore,-32,-3.2,Profit,Profit
+10,2,Clothing,Skirt,COD,Maharashtra,Mumbai,2,-4.99,Loss,Profit
+64,4,Clothing,Saree,COD,Madhya Pradesh,Bhopal,6,-7.89,Profit,Profit
+86,1,Electronics,Electronic Games,UPI,Maharashtra,Mumbai,-21,-22.87,Profit,Profit
+58,2,Furniture,Chairs,Debit Card,Jammu and Kashmir,Kashmir,-42,-27.84,Loss,Profit
+192,3,Clothing,Saree,COD,West Bengal,Kolkata,-146,-29.03,Profit,Profit
+34,5,Clothing,Leggings,COD,Gujarat,Ahmedabad,-12,-5.19,Profit,No Profit No Loss
+193,4,Clothing,T-shirt,UPI,Punjab,Amritsar,8,58.79,Profit,Profit
+668,3,Electronics,Printers,Credit Card,Nagaland,Kohima,-31,33.12,Loss,Loss
+104,2,Furniture,Furnishings,COD,Maharashtra,Mumbai,2,28.5,Profit,Profit
+45,2,Furniture,Chairs,COD,Gujarat,Ahmedabad,-15,-29.81,Loss,Profit
+70,3,Clothing,Stole,UPI,Bihar,Patna,24,-4.29,Profit,Profit
+1316,7,Electronics,Electronic Games,Credit Card,Madhya Pradesh,Indore,527,290.47,Profit,Profit
+227,2,Furniture,Furnishings,UPI,Madhya Pradesh,Indore,59,20.35,Profit,Profit
+83,3,Furniture,Chairs,COD,Rajasthan,Jaipur,-81,-9.33,Loss,Loss
+12,2,Clothing,Hankerchief,COD,Madhya Pradesh,Indore,1,-0.39,Profit,Profit
+520,3,Electronics,Phones,Credit Card,Jammu and Kashmir,Kashmir,151,82.04,Loss,Profit
+76,5,Clothing,Stole,COD,Madhya Pradesh,Indore,27,-8.7,Loss,Profit
+41,1,Furniture,Chairs,Credit Card,Madhya Pradesh,Indore,-6,-22.35,Profit,Profit
+26,2,Clothing,Hankerchief,UPI,Gujarat,Ahmedabad,11,1.79,Profit,Profit
+941,3,Furniture,Tables,UPI,Maharashtra,Mumbai,203,11.21,No Profit No Loss,Profit
+152,6,Clothing,Stole,UPI,Delhi,Delhi,50,39.06,Profit,Profit
+30,2,Clothing,T-shirt,COD,Gujarat,Ahmedabad,-25,1.19,Profit,Loss
+97,2,Clothing,Stole,Credit Card,Andhra Pradesh,Hyderabad,17,21.31,Profit,Profit
+32,2,Clothing,Stole,COD,Sikkim,Gangtok,1,4.47,Loss,Profit
+190,9,Furniture,Furnishings,Credit Card,Madhya Pradesh,Indore,19,-18.56,Profit,Profit
+443,1,Clothing,Saree,COD,Uttar Pradesh,Mathura,11,58.76,Profit,Profit
+204,3,Furniture,Bookcases,COD,Maharashtra,Mumbai,276,-5.21,Loss,Profit
+1461,5,Furniture,Tables,EMI,Maharashtra,Pune,202,278.81,Loss,Loss
+1118,2,Furniture,Tables,Credit Card,Goa,Goa,206,132.83,Profit,Profit
+442,2,Electronics,Electronic Games,UPI,Madhya Pradesh,Bhopal,31,1.13,Profit,Loss
+18,3,Clothing,Hankerchief,COD,Madhya Pradesh,Indore,1,3.82,Loss,Profit
+45,3,Clothing,Shirt,COD,Punjab,Chandigarh,6,2.58,Profit,Profit
+55,3,Clothing,T-shirt,COD,Bihar,Patna,3,10.22,Loss,Profit
+48,3,Clothing,Stole,COD,Delhi,Delhi,2,0.64,Profit,Profit
+40,3,Clothing,Stole,COD,Maharashtra,Mumbai,-37,-5.22,Loss,Loss
+207,4,Clothing,Hankerchief,COD,Maharashtra,Mumbai,37,32.17,Loss,Loss
+75,3,Clothing,Shirt,EMI,Maharashtra,Mumbai,0,11.67,Loss,Profit
+26,2,Clothing,Stole,UPI,Nagaland,Kohima,-5,-5.92,Profit,Profit
+490,8,Furniture,Bookcases,UPI,Maharashtra,Mumbai,-128,-34.92,Loss,Loss
+539,7,Furniture,Furnishings,Debit Card,Madhya Pradesh,Indore,-146,51.73,Profit,Profit
+10,2,Clothing,Hankerchief,COD,Nagaland,Kohima,2,-2.25,Loss,Profit
+97,7,Clothing,Hankerchief,UPI,Madhya Pradesh,Indore,36,2.52,Profit,Loss
+73,3,Furniture,Chairs,UPI,Maharashtra,Mumbai,-36,-28.68,Profit,Profit
+155,3,Furniture,Furnishings,EMI,Kerala,Thiruvananthapuram,56,-44.77,Loss,Loss
+774,3,Electronics,Accessories,COD,West Bengal,Kolkata,170,117.02,Loss,Profit
+206,1,Electronics,Printers,Credit Card,Madhya Pradesh,Indore,12,38.54,Loss,Loss
+210,4,Clothing,Hankerchief,Credit Card,Bihar,Patna,-50,29.93,Profit,Profit
+22,3,Clothing,Hankerchief,COD,Maharashtra,Mumbai,8,3.9,Profit,Profit
+34,3,Clothing,Saree,COD,Bihar,Patna,3,-8.81,Loss,Loss
+34,2,Clothing,Stole,COD,Maharashtra,Pune,12,-1.67,Loss,Profit
+122,7,Furniture,Furnishings,COD,Kerala,Thiruvananthapuram,59,-46.82,Profit,Profit
+48,1,Clothing,Hankerchief,COD,Maharashtra,Pune,15,8.4,Profit,Loss
+487,4,Electronics,Phones,EMI,Rajasthan,Jaipur,143,55.92,Profit,Profit
+711,4,Clothing,Saree,Debit Card,Sikkim,Gangtok,-8,63.9,Loss,Loss
+122,9,Electronics,Accessories,COD,Maharashtra,Pune,-66,-30.18,Profit,Loss
+47,2,Clothing,Stole,COD,Delhi,Delhi,1,2.68,Profit,Profit
+158,3,Clothing,Hankerchief,UPI,Gujarat,Surat,38,39.24,Loss,Profit
+241,4,Electronics,Electronic Games,COD,Nagaland,Kohima,-77,-74.69,Profit,Profit
+28,4,Clothing,Hankerchief,COD,Madhya Pradesh,Indore,14,-1.36,Profit,Profit
+207,2,Electronics,Accessories,UPI,Gujarat,Ahmedabad,33,38.73,Profit,Profit
+367,3,Electronics,Electronic Games,UPI,Madhya Pradesh,Indore,73,34.9,Profit,Loss
+355,2,Clothing,Saree,Debit Card,Maharashtra,Mumbai,-4,18.12,No Profit No Loss,Loss
+413,9,Furniture,Chairs,COD,Madhya Pradesh,Indore,-314,36.82,Profit,Profit
+85,2,Clothing,Shirt,UPI,Bihar,Patna,13,16.88,Loss,Loss
+48,1,Clothing,Saree,COD,Maharashtra,Mumbai,6,-10.82,Profit,Profit
+1514,4,Electronics,Printers,EMI,Madhya Pradesh,Indore,742,157.87,Loss,Profit
+36,1,Electronics,Electronic Games,COD,Jammu and Kashmir,Kashmir,-7,-2.41,Loss,Profit
+30,3,Clothing,Hankerchief,UPI,Gujarat,Ahmedabad,14,0.06,Profit,Profit
+25,3,Clothing,Leggings,Debit Card,Madhya Pradesh,Indore,11,3.31,Loss,Profit
+223,3,Electronics,Phones,COD,Punjab,Amritsar,4,-23.9,Profit,Profit
+103,2,Clothing,Saree,Credit Card,West Bengal,Kolkata,46,-9.91,Loss,Loss
+50,5,Clothing,Stole,COD,Maharashtra,Pune,25,-1.32,Profit,Profit
+15,1,Clothing,Hankerchief,Debit Card,Rajasthan,Jaipur,4,5.1,Profit,Profit
+444,4,Electronics,Phones,EMI,Bihar,Patna,-200,41.28,Loss,Loss
+1355,5,Clothing,Trousers,COD,Madhya Pradesh,Bhopal,-60,465.95,Profit,Profit
+158,3,Clothing,Stole,EMI,Andhra Pradesh,Hyderabad,69,15.31,Profit,Loss
+29,2,Clothing,Stole,COD,Bihar,Patna,3,-6.07,Profit,Profit
+13,2,Clothing,Skirt,COD,Madhya Pradesh,Bhopal,-13,-2.23,Profit,Profit
+33,2,Clothing,Hankerchief,COD,Bihar,Patna,9,7.38,Profit,Loss
+47,2,Clothing,Kurti,Debit Card,Maharashtra,Mumbai,-20,17.19,Profit,Profit
+767,5,Clothing,Trousers,COD,Gujarat,Ahmedabad,-353,156.97,Profit,Profit
+487,3,Electronics,Printers,Debit Card,Rajasthan,Udaipur,-23,17.06,Profit,Profit
+670,5,Furniture,Bookcases,Debit Card,Gujarat,Ahmedabad,15,88.36,Profit,Profit
+30,1,Clothing,T-shirt,COD,Bihar,Patna,6,1.03,Profit,Loss
+151,3,Clothing,Hankerchief,EMI,Maharashtra,Mumbai,9,30.93,Profit,Profit
+27,2,Clothing,Shirt,Debit Card,Karnataka,Bangalore,-25,8.5,Profit,Profit
+29,2,Clothing,Stole,COD,Madhya Pradesh,Indore,10,-7.41,No Profit No Loss,Profit
+24,5,Clothing,Hankerchief,Debit Card,Madhya Pradesh,Indore,11,0.99,Profit,Profit
+571,12,Clothing,Stole,Debit Card,Uttar Pradesh,Mathura,108,56.38,Profit,Profit
+934,7,Electronics,Electronic Games,COD,Punjab,Chandigarh,-916,99.58,Profit,Loss
+1030,8,Electronics,Printers,UPI,Haryana,Chandigarh,206,187.03,Loss,Loss
+83,3,Clothing,Stole,UPI,Uttar Pradesh,Mathura,12,7.43,Profit,Profit
+499,4,Clothing,Saree,COD,Rajasthan,Udaipur,33,49.81,Profit,Loss
+19,2,Clothing,Hankerchief,Debit Card,Madhya Pradesh,Indore,8,4.73,Loss,Profit
+637,5,Clothing,Saree,UPI,Maharashtra,Mumbai,113,-133.7,Loss,Loss
+137,3,Electronics,Phones,Debit Card,Andhra Pradesh,Hyderabad,-41,-20.05,No Profit No Loss,Profit
+214,3,Electronics,Accessories,COD,Maharashtra,Mumbai,30,23.95,Profit,Profit
+74,3,Clothing,Stole,COD,Goa,Goa,29,-6.26,Profit,Profit
+29,4,Clothing,Leggings,COD,Maharashtra,Mumbai,-24,1.67,Loss,Loss
+141,4,Clothing,Shirt,UPI,Rajasthan,Jaipur,10,44.66,Profit,Profit
+170,5,Clothing,T-shirt,UPI,Punjab,Amritsar,19,49.41,Profit,Profit
